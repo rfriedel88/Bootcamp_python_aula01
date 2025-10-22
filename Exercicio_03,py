@@ -1,0 +1,8 @@
+# Refatora o Exercício01 utilizando Variaveis
+# Criar um Programa que o usuário digita o seu nome e retorna o número de caracteres
+#print(len(input("Digite o seu nome: ")))
+
+entrada=input("Digite o seu nome: ")
+
+print(len(entrada))
+
